@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "name": "aikoa-background-worker",
+      "script": "background/background_worker.py",
+      "interpreter": "python3",
+      "cwd": "./",
+      "env": {
+        "PYTHONPATH": "./"
+      }
+    }
+  ]
+}
